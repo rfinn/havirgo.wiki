@@ -1,4 +1,4 @@
-# halphagui
+# Summary of halphagui
 
 * creates cutouts
 * subtracts sky from cutouts
