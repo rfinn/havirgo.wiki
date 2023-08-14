@@ -45,7 +45,9 @@ parallel --eta  ~/github/havirgo/python/reproject_images_2ha.py :::: virgo-cutou
 
 
 ### measure elliptical photometry on the new continuum-subtracted image (CS-gr) image using photutils
-TODO 
+
+`get_gr_cont_phot.py`
+
 ### run elliptical photometry on the g and r images as well.
 TODO
 
