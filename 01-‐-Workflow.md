@@ -11,12 +11,12 @@ The main tasks that the halphagui completes are:
   * photutils geometry
 
 The procedure for running the halphagui in auto mode is described [here](https://github.com/rfinn/halphagui/wiki/7-Running-gui-in-auto-mode-on-Virgo-Filaments-Sample).
+These instructions include downloading the Legacy, WISE and GALEX images.
 
 # havirgo - post halphagui
 ## Get Color-Corrected Continuum-Subtracted Image
 
-### download legacy images
-Right now, this is done with code from HalphaImaging.  Need to move this over to havirgo.
+o.
 
 ### reproject legacy g and r image to the halpha image
 
