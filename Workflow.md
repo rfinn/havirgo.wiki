@@ -10,12 +10,18 @@
   * photutils geometry
 
 # havirgo - post halphagui
-* download legacy images
-* reproject legacy g and r image to the halpha image
-* subtract continuum, using a linear fit of r to halpha based on the g-r color
-* measure elliptical photometry on the new continuum-subtracted image (CS-gr) image using photutils
+## download legacy images
+## reproject legacy g and r image to the halpha image
+## subtract continuum, using a linear fit of r to halpha based on the g-r color
+## measure elliptical photometry on the new continuum-subtracted image (CS-gr) image using photutils
 
-* run elliptical photometry on the g and r images as well.
-* create a stellar mass image from g-r imge
-* run elliptical photometry on the stellar mass profile
-* create a sSFR profile
+## run elliptical photometry on the g and r images as well.
+## create a stellar mass image from g-r imge
+## run elliptical photometry on the stellar mass profile
+## create a sSFR profile
+
+# Publishing Results to the web
+
+## Coadded Images
+
+## Individual Galaxies
