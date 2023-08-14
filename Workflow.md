@@ -9,7 +9,7 @@
   * galfit geometry (BA, PA)
   * photutils geometry
 
-# Post halphagui
+# havirgo - post halphagui
 * download legacy images
 * reproject legacy g and r image to the halpha image
 * subtract continuum, using a linear fit of r to halpha based on the g-r color
