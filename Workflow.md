@@ -19,8 +19,26 @@ The program that does this is:
 ```
 reproject_images_2ha.py
 ```
-
 This is designed to work with `gnu parallel`.
+
+Run from the cutouts directory that contains a subdirectory for each galaxy.  
+```
+/data-pool/Halpha/halphagui-output-20230713/cutouts
+```
+Note galaxies that were observed more than once will have a directory for each observation.
+
+
+To run with parallel from the cutouts directory:
+
+create a list of all the subdirectories:
+```
+ls -d VFID* > virgo-cutouts.txt
+```
+Then call parallel:
+```
+parallel --eta  ~/github/havirgo/python/reproject_images_2ha.py :::: virgo-cutouts.txt 
+```
+
 
 ### subtract continuum, using a linear fit of r to halpha based on the g-r color
 ### measure elliptical photometry on the new continuum-subtracted image (CS-gr) image using photutils
