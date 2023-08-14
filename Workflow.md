@@ -65,9 +65,3 @@ TODO
 
 ### create a sSFR profile
 TODO 
-
-# Publishing Results to the web
-
-## Coadded Images
-
-## Individual Galaxies
