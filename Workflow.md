@@ -39,14 +39,24 @@ Then call parallel:
 parallel --eta  ~/github/havirgo/python/reproject_images_2ha.py :::: virgo-cutouts.txt 
 ```
 
-
 ### subtract continuum, using a linear fit of r to halpha based on the g-r color
-### measure elliptical photometry on the new continuum-subtracted image (CS-gr) image using photutils
 
+`subtract_continuum.py`
+
+
+### measure elliptical photometry on the new continuum-subtracted image (CS-gr) image using photutils
+TODO 
 ### run elliptical photometry on the g and r images as well.
+TODO
+
 ### create a stellar mass image from g-r imge
+TODO
+
 ### run elliptical photometry on the stellar mass profile
+TODO 
+
 ### create a sSFR profile
+TODO 
 
 # Publishing Results to the web
 
