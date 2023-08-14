@@ -16,7 +16,6 @@ These instructions include downloading the Legacy, WISE and GALEX images.
 # havirgo - post halphagui
 ## Get Color-Corrected Continuum-Subtracted Image
 
-o.
 
 ### reproject legacy g and r image to the halpha image
 
