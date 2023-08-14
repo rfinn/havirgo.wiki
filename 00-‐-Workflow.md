@@ -10,6 +10,8 @@
   * photutils geometry
 
 # havirgo - post halphagui
+## Get Color-Corrected Continuum-Subtracted Image
+
 ### download legacy images
 Right now, this is done with code from HalphaImaging.  Need to move this over to havirgo.
 
@@ -56,6 +58,7 @@ measure elliptical photometry on the new continuum-subtracted image (CS-gr) imag
 run elliptical photometry on the g and r images as well.
 
 TODO
+## Get Stellar Mass Image and Profile
 
 ### create a stellar mass image from g-r imge
 TODO
