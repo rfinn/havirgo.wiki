@@ -1,5 +1,6 @@
 # Summary of halphagui
 
+The main tasks that the halphagui completes are:
 * creates cutouts
 * subtracts sky from cutouts
 * subtracts continuum based on ZPs in r and Halpha images
@@ -8,6 +9,8 @@
 * runs photutils elliptical photometry on r-band and continuum-subtracted H-alpha images using
   * galfit geometry (BA, PA)
   * photutils geometry
+
+The procedure for running the halphagui in auto mode is described [here](https://github.com/rfinn/halphagui/wiki/7-Running-gui-in-auto-mode-on-Virgo-Filaments-Sample).
 
 # havirgo - post halphagui
 ## Get Color-Corrected Continuum-Subtracted Image
