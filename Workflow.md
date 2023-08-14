@@ -19,7 +19,7 @@ The program that does this is:
 ```
 reproject_images_2ha.py
 ```
-This is designed to work with `gnu parallel`.
+
 
 Run from the cutouts directory that contains a subdirectory for each galaxy.  
 ```
@@ -28,12 +28,12 @@ Run from the cutouts directory that contains a subdirectory for each galaxy.
 Note galaxies that were observed more than once will have a directory for each observation.
 
 
-To run with parallel from the cutouts directory:
-
+This is designed to work with `gnu parallel`. To run with parallel, type the following command from the `cutouts` directory to 
 create a list of all the subdirectories:
 ```
 ls -d VFID* > virgo-cutouts.txt
 ```
+
 Then call parallel:
 ```
 parallel --eta  ~/github/havirgo/python/reproject_images_2ha.py :::: virgo-cutouts.txt 
