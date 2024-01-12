@@ -25,11 +25,16 @@ reproject_images_2ha.py
 ```
 
 
-Run from the cutouts directory that contains a subdirectory for each galaxy.  
+Run from the cutouts directory that contains a subdirectory for each galaxy. 
 ```
 /data-pool/Halpha/halphagui-output-20230713/cutouts
 ```
-Note galaxies that were observed more than once will have a directory for each observation.
+
+On draco, first make sure that you are in the virgo environment:
+```
+conda activate virgo
+``` 
+
 
 
 This is designed to work with `gnu parallel`. To run with parallel, type the following command from the `cutouts` directory to 
@@ -37,24 +42,33 @@ create a list of all the subdirectories:
 ```
 ls -d VFID* > virgo-cutouts.txt
 ```
+Note galaxies that were observed more than once will have a directory for each observation.  As of 2024-01-12, the file contains 859 lines.
 
 Then call parallel:
 ```
-parallel --eta  ~/github/havirgo/python/reproject_images_2ha.py :::: virgo-cutouts.txt 
+parallel --eta  python ~/github/havirgo/python/reproject_images_2ha.py :::: virgo-cutouts.txt 
 ```
 
 ### subtract color-based continuum
 
-subtract continuum, using a linear fit of r to halpha based on the g-r color
+subtract continuum, using a linear fit of r to halpha based on the g-r color.
 
 `subtract_continuum.py`
 
+This can be run in the same way as `reproject_images_2ha.py`.  Again, from the cutouts directory, type:
+```
+parallel --eta  python ~/github/havirgo/python/subtract_continuum.py :::: virgo-cutouts.txt 
+```
 
 ### measure photometry
 
 measure elliptical photometry on the new continuum-subtracted image (CS-gr) image using photutils
 
 `get_gr_cont_phot.py`
+
+```
+parallel --eta  python ~/github/havirgo/python/get_gr_cont_phot.py :::: virgo-cutouts.txt 
+```
 
 ### run elliptical photometry on the g and r images as well.
 run elliptical photometry on the g and r images as well.
