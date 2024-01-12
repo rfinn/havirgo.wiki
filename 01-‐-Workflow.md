@@ -84,11 +84,18 @@ TODO
 
 ## Get Stellar Mass Image and Profile
 
-### create a stellar mass image from g-r imge
+### create a stellar mass image from g-r image
+We can use the Taylor+2011 prescription here.  Will need the g or r image in solar luminosities.
+
 TODO
+
+### Create a sSFR image
+
+divide color-based, continuum-subtracted halpha image by the stellar mass image.
 
 ### run elliptical photometry on the stellar mass profile
 TODO 
 
 ### create a sSFR profile
 TODO 
+
