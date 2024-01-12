@@ -66,6 +66,13 @@ measure elliptical photometry on the new continuum-subtracted image (CS-gr) imag
 
 `get_gr_cont_phot.py`
 
+To test on one galaxy:
+```
+python ~/github/havirgo/python/get_gr_cont_phot.py VFID6352-NGC5806-BOK-20210418-VFID6406
+
+```
+
+To run on the full sample:
 ```
 parallel --eta  python ~/github/havirgo/python/get_gr_cont_phot.py :::: virgo-cutouts.txt 
 ```
@@ -74,6 +81,7 @@ parallel --eta  python ~/github/havirgo/python/get_gr_cont_phot.py :::: virgo-cu
 run elliptical photometry on the g and r images as well.
 
 TODO
+
 ## Get Stellar Mass Image and Profile
 
 ### create a stellar mass image from g-r imge
