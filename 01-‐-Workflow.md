@@ -78,14 +78,14 @@ parallel --eta  python ~/github/havirgo/python/get_gr_cont_phot.py :::: virgo-cu
 ```
 
 ### run elliptical photometry on the g and r images as well.
-run elliptical photometry on the g and r images as well.
+run elliptical photometry on the g and r images as well.  Actually, why do I need to do this?
 
 TODO
 
 ## Get Stellar Mass Image and Profile
 
 ### create a stellar mass image from g-r image
-We can use the Taylor+2011 prescription here.  Will need the g or r image in solar luminosities.
+We can use the Taylor+2011 prescription here.  Actually, we can't because Taylor+2011 uses (g-i) not (g-r) color.  Will need the g or r image in solar luminosities.
 
 TODO
 
