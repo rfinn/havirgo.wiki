@@ -60,6 +60,8 @@ This can be run in the same way as `reproject_images_2ha.py`.  Again, from the c
 parallel --eta  python ~/github/havirgo/python/subtract_continuum.py :::: virgo-cutouts.txt 
 ```
 
+TODO - create an image that is SFR or erg/s/cm^2
+
 ### measure photometry
 
 measure elliptical photometry on the new continuum-subtracted image (CS-gr) image using photutils
@@ -86,6 +88,8 @@ TODO
 
 ### create a stellar mass image from g-r image
 We can use the Taylor+2011 prescription here.  Actually, we can't because Taylor+2011 uses (g-i) not (g-r) color.  Will need the g or r image in solar luminosities.
+
+Table 1 : [Du & McGaugh 2020](https://iopscience.iop.org/article/10.3847/1538-3881/aba754) gives a summary table of several different calibrations in terms of (g-r) color, so we can use this.
 
 TODO
 
