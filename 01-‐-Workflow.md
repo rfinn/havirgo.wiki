@@ -62,7 +62,7 @@ parallel --eta  python ~/github/havirgo/python/subtract_continuum.py :::: virgo-
 
 TODO - create an image that is SFR or erg/s/cm^2
 
-### measure photometry
+### measure photometry - skipping for now
 
 measure elliptical photometry on the new continuum-subtracted image (CS-gr) image using photutils
 
@@ -91,15 +91,17 @@ We can use the Taylor+2011 prescription here.  Actually, we can't because Taylor
 
 Table 1 : [Du & McGaugh 2020](https://iopscience.iop.org/article/10.3847/1538-3881/aba754) gives a summary table of several different calibrations in terms of (g-r) color, so we can use this.
 
-TODO
+```
+parallel --eta python ~/github/havirgo/python/make_mstar_image.py :::: virgo-cutouts.txt
+```
 
-### Create a sSFR image
 
-divide color-based, continuum-subtracted halpha image by the stellar mass image.
 
-### run elliptical photometry on the stellar mass profile
-TODO 
+### run elliptical photometry on the stellar mass, SFR, and sSFR images
 
-### create a sSFR profile
-TODO 
+```
+parallel --eta python ~/github/havirgo/python/get_mstar_sfr_phot.py  :::: virgo-cutouts.txt
+```
+
+
 
