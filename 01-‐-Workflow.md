@@ -60,9 +60,10 @@ This can be run in the same way as `reproject_images_2ha.py`.  Again, from the c
 parallel --eta  python ~/github/havirgo/python/subtract_continuum.py :::: virgo-cutouts.txt 
 ```
 
-TODO - create an image that is SFR or erg/s/cm^2
 
-### measure photometry - skipping for now
+### measure photometry
+
+* I am skipping for now b/c it's slow.  I will run this once we get the continuum levels set.
 
 measure elliptical photometry on the new continuum-subtracted image (CS-gr) image using photutils
 
@@ -83,6 +84,7 @@ parallel --eta  python ~/github/havirgo/python/get_gr_cont_phot.py :::: virgo-cu
 run elliptical photometry on the g and r images as well.  Actually, why do I need to do this?
 
 TODO
+not sure if we need this, actually.  I can't remember why I wanted to do it.
 
 ## Get Stellar Mass Image and Profile
 
