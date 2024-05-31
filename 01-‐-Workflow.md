@@ -112,7 +112,10 @@ Table 1 : [Du & McGaugh 2020](https://iopscience.iop.org/article/10.3847/1538-38
 parallel --eta python ~/github/havirgo/python/make_mstar_image.py :::: virgo-cutouts.txt
 ```
 
-
+Run time information:
+```
+ETA: 0s Left: 0 AVG: 0.14s  local:0/868/100%/0.1s 
+```
 
 ### run elliptical photometry on the stellar mass, SFR, and sSFR images
 
