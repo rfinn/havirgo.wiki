@@ -14,6 +14,12 @@ The procedure for running the halphagui in auto mode is described [here](https:/
 These instructions include downloading the Legacy, WISE and GALEX images.
 
 # havirgo - post halphagui
+
+## Make sure all galaxies have the legacy images
+
+```
+python ~/github/havirgo/python/get_missing_legacy_cutouts.py
+```
 ## Get Color-Corrected Continuum-Subtracted Image
 
 
