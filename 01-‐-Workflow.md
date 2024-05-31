@@ -137,5 +137,10 @@ Run time information:
 ETA: 1s Left: 2 AVG: 0.63s  local:2/866/100%/0.6s
 ```
 
+Last one is a doozy.  Probably M51...
+```
+ETA: 0s Left: 0 AVG: 0.71s  local:0/868/100%/0.7s
+```
+
 
 
