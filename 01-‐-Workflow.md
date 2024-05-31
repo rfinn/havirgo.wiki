@@ -101,7 +101,7 @@ run elliptical photometry on the g and r images as well.  Actually, why do I nee
 TODO
 not sure if we need this, actually.  I can't remember why I wanted to do it.
 
-## Get Stellar Mass Image and Profile
+## Get Stellar Mass and H-alpha SFR Images and Measure Photometry
 
 ### create a stellar mass image from g-r image
 We can use the Taylor+2011 prescription here.  Actually, we can't because Taylor+2011 uses (g-i) not (g-r) color.  Will need the g or r image in solar luminosities.
