@@ -134,7 +134,7 @@ parallel --eta python ~/github/havirgo/python/get_mstar_sfr_phot.py  :::: virgo-
 
 Run time information:
 ```
-
+ETA: 1s Left: 2 AVG: 0.63s  local:2/866/100%/0.6s
 ```
 
 
