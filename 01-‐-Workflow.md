@@ -72,7 +72,7 @@ parallel --eta  python ~/github/havirgo/python/subtract_continuum.py :::: virgo-
 
 This runs pretty quickly:
 ```
-ETA: 0s Left: 0 AVG: 0.16s  local:0/868/100%/0.2s 
+ETA: 0s Left: 0 AVG: 0.23s  local:0/868/100%/0.2s
 ```
 
 Then run Gautam's version that determines scale factor automatically.  Again, from the cutouts directory, type:
