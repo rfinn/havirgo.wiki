@@ -49,6 +49,7 @@ Then call parallel:
 parallel --eta  python ~/github/havirgo/python/reproject_images_2ha.py :::: virgo-cutouts.txt 
 ```
 
+
 ### subtract color-based continuum
 
 subtract continuum, using a linear fit of r to halpha based on the g-r color.
@@ -59,6 +60,17 @@ This can be run in the same way as `reproject_images_2ha.py`.  Again, from the c
 ```
 parallel --eta  python ~/github/havirgo/python/subtract_continuum.py :::: virgo-cutouts.txt 
 ```
+
+This runs pretty quickly:
+```
+ETA: 0s Left: 0 AVG: 0.16s  local:0/868/100%/0.2s 
+```
+
+Then run Gautam's version that determines scale factor automatically.  Again, from the cutouts directory, type:
+```
+parallel --eta  python ~/github/havirgo/python/subtract_continuum_auto.py :::: virgo-cutouts.txt 
+```
+
 
 
 ### measure photometry
