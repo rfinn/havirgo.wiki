@@ -191,6 +191,12 @@ The second time through I got a little longer time:
 ```
 ETA: 0s Left: 0 AVG: 0.28s  local:0/718/100%/0.3s 
 ```
+
+More recent stats (but a lot of failures...):
+```
+
+```
+
 NOTE: a lot of the legacy images did not transfer the first time, or the second or third time, for that matter.  I don't know if this is because I am querying the website too many times.  Would be good to figure out a solution for this...
 
 ### To Fill In Galaxies with Missing Legacy Images
