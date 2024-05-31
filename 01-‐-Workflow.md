@@ -82,7 +82,7 @@ parallel --eta  python ~/github/havirgo/python/subtract_continuum_auto.py :::: v
 
 This takes about twice as long, but it still runs pretty quickly (def time to refill coffee):
 ```
-ETA: 0s Left: 0 AVG: 0.41s  local:0/868/100%/0.4s
+ETA: 0s Left: 0 AVG: 0.51s  local:0/868/100%/0.5s
 ```
 
 ### measure photometry
