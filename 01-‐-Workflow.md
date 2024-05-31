@@ -119,8 +119,14 @@ ETA: 0s Left: 0 AVG: 0.14s  local:0/868/100%/0.1s
 
 ### run elliptical photometry on the stellar mass, SFR, and sSFR images
 
+NOTE: this has to be run in `venv` because it is using the `halphagui` programs.
 ```
 parallel --eta python ~/github/havirgo/python/get_mstar_sfr_phot.py  :::: virgo-cutouts.txt
+```
+
+Run time information:
+```
+
 ```
 
 
