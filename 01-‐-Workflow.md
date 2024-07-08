@@ -51,7 +51,7 @@ ls -d VFID* > virgo-cutouts.txt
 Note galaxies that were observed more than once will have a directory for each observation.  
 * As of 2024-01-12, the file contains 859 lines.
 * As of 2024-05-31, the file contains 868 lines.
-
+* As of 2024-07-08, the file contains 870 lines...
 
 Then call parallel:
 ```
