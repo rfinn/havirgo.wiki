@@ -137,7 +137,8 @@ ETA: 0s Left: 0 AVG: 0.14s  local:0/868/100%/0.1s
 
 ### run elliptical photometry on the stellar mass, SFR, and sSFR images
 
-NOTE: this has to be run in `venv` because it is using the `halphagui` programs.
+> [!NOTE] 
+> This has to be run in `venv` because it is using the `halphagui` programs.
 
 You can have two different terminals with the different environments, or do the following:
 ```
