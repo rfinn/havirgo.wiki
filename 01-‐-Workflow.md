@@ -17,6 +17,9 @@ These instructions include downloading the Legacy, WISE and GALEX images.
 
 ## Make sure all galaxies have the legacy images
 
+> !NOTE
+> Need to wipe legacy images and redownload at the native pixel scale of 0.262 arcsec/pixel.
+
 ```
 python ~/github/havirgo/python/get_missing_legacy_cutouts.py
 ```
@@ -59,6 +62,7 @@ parallel --eta  python ~/github/havirgo/python/reproject_images_2ha.py :::: virg
 ```
 
 
+
 ### subtract color-based continuum
 
 subtract continuum, using a linear fit of r to halpha based on the g-r color.
@@ -74,6 +78,11 @@ This runs pretty quickly:
 ```
 ETA: 0s Left: 0 AVG: 0.23s  local:0/868/100%/0.2s
 ```
+
+>! NOTE
+> I got some errors (masked arrays different sizes) when running this on 2024-July-08.  Check if this persists after redownloading
+> the legacy images.  It could be that something is slightly out of alignment after redoing cutouts (b/c I didn't redownload the legacy images).
+
 
 Then run Gautam's version that determines scale factor automatically.  Again, from the cutouts directory, type:
 ```
