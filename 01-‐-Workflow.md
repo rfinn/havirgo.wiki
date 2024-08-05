@@ -94,7 +94,7 @@ This can be run in the same way as `reproject_images_2ha.py`.
 From linux laptop, copy file with continuum scale factors to draco:
 ```
 cd /home/rfinn/research/Virgo/halpha-tables
-scp conscale_factors.txt draco:/data-pool/Halpha/halphagui-output-20240522/cutouts
+scp conscale_factors.txt draco:/data-pool/Halpha/halphagui-output-20240522/cutouts/.
 ```
 
 Then from the cutouts directory on draco, type:
