@@ -99,6 +99,11 @@ scp conscale_factors.txt draco:/data-pool/Halpha/halphagui-output-20240522/cutou
 
 Then from the cutouts directory on draco, type:
 ```
+cat conscale_factors.txt | parallel --eta --colsep '\t' python ~/github/havirgo/python/subtract_continuum.py {1} {2}
+```
+
+outdated:
+```
 parallel --eta  python ~/github/havirgo/python/subtract_continuum.py :::: conscale_factors.txt 
 ```
 
