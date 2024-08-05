@@ -69,9 +69,17 @@ subtract continuum, using a linear fit of r to halpha based on the g-r color.
 
 `subtract_continuum.py`
 
-This can be run in the same way as `reproject_images_2ha.py`.  Again, from the cutouts directory, type:
+This can be run in the same way as `reproject_images_2ha.py`.  
+
+From linux laptop, copy file with continuum scale factors to draco:
 ```
-parallel --eta  python ~/github/havirgo/python/subtract_continuum.py :::: virgo-cutouts.txt 
+cd /home/rfinn/research/Virgo/halpha-tables
+scp conscale_factors.txt draco:/data-pool/Halpha/halphagui-output-20240522/cutouts
+```
+
+Then from the cutouts directory on draco, type:
+```
+parallel --eta  python ~/github/havirgo/python/subtract_continuum.py :::: conscale_factors.txt 
 ```
 
 This runs pretty quickly:
@@ -80,20 +88,21 @@ ETA: 0s Left: 0 AVG: 0.23s  local:0/868/100%/0.2s
 ```
 
 > [!NOTE]
-> I got some errors (masked arrays different sizes) when running this on 2024-July-08.  Check if this persists after redownloading
-> the legacy images.  It could be that something is slightly out of alignment after redoing cutouts (b/c I didn't redownload the legacy images).
+> I got some errors (masked arrays different sizes) when running this on 2024-July-08.  It could be that something is slightly out of alignment after redoing cutouts (b/c I didn't redownload the legacy images).  This is an issue with the images that were reprojected to halpha.  So ```rm VFID*/legacy/*ha*.fits``` should do the trick.
 
 
+<!---
 Then run Gautam's version that determines scale factor automatically.  Again, from the cutouts directory, type:
 ```
 parallel --eta  python ~/github/havirgo/python/subtract_continuum_auto.py :::: virgo-cutouts.txt 
 ```
 
+
 This takes about twice as long, but it still runs pretty quickly (def time to refill coffee):
 ```
 ETA: 0s Left: 0 AVG: 0.51s  local:0/868/100%/0.5s
 ```
-
+--->
 ### measure photometry
 
 * I am skipping for now b/c it's slow.  I will run this once we get the continuum levels set.
