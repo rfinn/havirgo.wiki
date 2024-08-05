@@ -54,14 +54,34 @@ ls -d VFID* > virgo-cutouts.txt
 Note galaxies that were observed more than once will have a directory for each observation.  
 * As of 2024-01-12, the file contains 859 lines.
 * As of 2024-05-31, the file contains 868 lines.
-* As of 2024-07-08, the file contains 870 lines...
+* As of 2024-07-08, the file contains 870 lines.
+* As of 2024-08-05, the file contains 869 lines (after removing VFID3992 which is outside INT footprint).
 
 Then call parallel:
 ```
 parallel --eta  python ~/github/havirgo/python/reproject_images_2ha.py :::: virgo-cutouts.txt 
 ```
 
+Problems:
+This galaxy has a colon in its NED name :(
+```
+CS image - exiting  VFID3551-NGC3190_WLQ2016X0001-INT-20190206-p050/VFID3551-NGC3190_WLQ2016X0001-INT-20190206-p050-CS.fits
+```
 
+Timing information:
+```
+ETA: 24s Left: 153 AVG: 0.16s  local:48/716/100%/0.2s
+ETA: 2s Left: 9 AVG: 0.28s  local:9/860/100%/0.3s   
+```
+The last few took a long time.  Doubled the average time to complete :(  I hate big cutouts...
+```
+ETA: 0s Left: 1 AVG: 0.35s  local:1/868/100%/0.3s
+```
+
+Final value:
+```
+ETA: 0s Left: 0 AVG: 0.40s  local:0/869/100%/0.4s
+```
 
 ### subtract color-based continuum
 
