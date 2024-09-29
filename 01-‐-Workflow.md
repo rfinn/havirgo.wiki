@@ -61,7 +61,9 @@ Note galaxies that were observed more than once will have a directory for each o
 * As of 2024-05-31, the file contains 868 lines.
 * As of 2024-07-08, the file contains 870 lines.
 * As of 2024-08-05, the file contains 869 lines (after removing VFID3992 which is outside INT footprint).
+* As of 2024-08-05, the file contains 868 lines - lol - not sure why the number changed...
 
+ 
 Then call parallel:
 ```
 parallel --eta  python ~/github/havirgo/python/reproject_images_2ha.py :::: virgo-cutouts.txt 
@@ -159,7 +161,23 @@ To run on the full sample:
 parallel --eta  python ~/github/havirgo/python/get_gr_cont_phot.py :::: virgo-cutouts.txt 
 ```
 
+Then stack the output tables.  From cutouts directory:
+```
+python ~/github/havirgo/python/stack-cutout-halpha-tables.py
+```
 
+And check to see if any are missing by running the following from cutouts directory:
+```
+python ~/github/havirgo/python/check_for_csgr_photwrapper_output.py
+```
+
+NOTE: 2024-09-29 fixed problem in parsing the directory name for a few.  And then commented out part where it calculates the R30, R50 and R90 for image2.  It was taking for ever/never finishing, and I don't know how useful these measurements will be.  We have other estimates for these, including R20 and R80 from statmorph.
+
+Then moved the output file over to my laptop:
+```
+scp draco:/data-pool/Halpha/halphagui-output-20240522/cutouts/csgr-output-combined-2024-Sep-29.fits .
+csgr-output-combined-2024-Sep-29.fits
+```
 
 ### run elliptical photometry on the g and r images as well.
 run elliptical photometry on the g and r images as well.  Actually, why do I need to do this?
