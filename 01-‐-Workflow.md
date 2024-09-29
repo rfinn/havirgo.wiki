@@ -21,7 +21,7 @@ These instructions include downloading the Legacy, WISE and GALEX images.
 > [!NOTE]
 > DONE! Need to wipe legacy images and redownload at the native pixel scale of 0.262 arcsec/pixel.
 
-> [!NOTE]
+> [!IMPORTANT]
 > Run this is the `virgo` conda environment
 
 
