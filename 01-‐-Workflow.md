@@ -18,8 +18,8 @@ These instructions include downloading the Legacy, WISE and GALEX images.
 ## Make sure all galaxies have the legacy images
 
 > [!NOTE]
-> Need to wipe legacy images and redownload at the native pixel scale of 0.262 arcsec/pixel.
-> DONE!
+> DONE! Need to wipe legacy images and redownload at the native pixel scale of 0.262 arcsec/pixel.
+> 
 
 ```
 python ~/github/havirgo/python/get_missing_legacy_cutouts.py
