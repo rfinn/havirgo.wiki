@@ -67,11 +67,13 @@ Then call parallel:
 parallel --eta  python ~/github/havirgo/python/reproject_images_2ha.py :::: virgo-cutouts.txt 
 ```
 
-Problems:
-This galaxy has a colon in its NED name :(
+**Problems:**
+
+* This galaxy has a colon in its NED name :(  Should just replace with NGC3190, but how/where to make that switch?
 ```
 CS image - exiting  VFID3551-NGC3190_WLQ2016X0001-INT-20190206-p050/VFID3551-NGC3190_WLQ2016X0001-INT-20190206-p050-CS.fits
 ```
+
 
 Timing information:
 ```
