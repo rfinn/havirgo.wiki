@@ -227,6 +227,8 @@ Last one is a doozy.  Probably M51...
 ETA: 0s Left: 0 AVG: 0.71s  local:0/868/100%/0.7s
 ```
 
+>!WARNING
+> The errors are not correct and need to be dealt with asap.  could be b/c scaling to SFR makes poisson errors invalid?
 
 # Build webpage for cutouts
 In order for the webpage to have the right images in the **Next** and **Previous** links, all of the cutouts need to be in the same directory.  This is the case for /data-pool/Halpha/halphagui-output-20230711/cutouts/
