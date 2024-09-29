@@ -73,6 +73,9 @@ parallel --eta  python ~/github/havirgo/python/reproject_images_2ha.py :::: virg
 ```
 CS image - exiting  VFID3551-NGC3190_WLQ2016X0001-INT-20190206-p050/VFID3551-NGC3190_WLQ2016X0001-INT-20190206-p050-CS.fits
 ```
+  * actually, the NED name we are using is for the x-ray source, not the galaxy, so we should strip everything after the colon.
+  * this will require updating main table...
+  * for now, I can just rename the directory and all the files in it.
 
 
 Timing information:
