@@ -19,6 +19,7 @@ These instructions include downloading the Legacy, WISE and GALEX images.
 
 > [!NOTE]
 > Need to wipe legacy images and redownload at the native pixel scale of 0.262 arcsec/pixel.
+> DONE!
 
 ```
 python ~/github/havirgo/python/get_missing_legacy_cutouts.py
