@@ -152,6 +152,8 @@ To run on the full sample:
 parallel --eta  python ~/github/havirgo/python/get_gr_cont_phot.py :::: virgo-cutouts.txt 
 ```
 
+2024-09-29: continuum values are set, so going to run this now.  Also made edits to fix errors in function to run statmorph on the halpha image.
+
 ### run elliptical photometry on the g and r images as well.
 run elliptical photometry on the g and r images as well.  Actually, why do I need to do this?
 
