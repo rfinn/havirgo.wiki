@@ -140,7 +140,8 @@ ETA: 0s Left: 0 AVG: 0.51s  local:0/868/100%/0.5s
 --->
 ### measure photometry
 2024-09-29: continuum values are set, so going to run this now.  Also made edits to fix errors in function to run statmorph on the halpha image.
-> [!IMPORTANT] This must be run in `haphagui` `venv`.  
+> [!IMPORTANT] 
+> This must be run in `haphagui` environment `venv`.  
 
 
 measure elliptical photometry on the new continuum-subtracted image (CS-gr) image using photutils
