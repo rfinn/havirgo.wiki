@@ -161,7 +161,9 @@ To run on the full sample:
 parallel --eta  python ~/github/havirgo/python/get_gr_cont_phot.py :::: virgo-cutouts.txt 
 ```
 
-This takes a while....
+This takes a while, almost an hour?  Could look into cutting out some measurements that we are not using anymore, like fitting our own radii and magnitudes...
+
+
 ```
 ETA: 2854s Left: 699 AVG: 4.31s  local:48/169/100%/4.3s 
 ```
