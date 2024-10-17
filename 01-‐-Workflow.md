@@ -152,7 +152,7 @@ measure elliptical photometry on the new continuum-subtracted image (CS-gr) imag
 
 To test on one galaxy:
 ```
-python ~/github/havirgo/python/get_gr_cont_phot.py VFID6352-NGC5806-BOK-20210418-VFID6406
+python ~/github/havirgo/python/get_gr_cont_phot.py VFID0569-NGC5989-BOK-20220424-VFID0607
 
 ```
 
