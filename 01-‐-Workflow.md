@@ -161,6 +161,16 @@ To run on the full sample:
 parallel --eta  python ~/github/havirgo/python/get_gr_cont_phot.py :::: virgo-cutouts.txt 
 ```
 
+This takes a while....
+```
+ETA: 2854s Left: 699 AVG: 4.31s  local:48/169/100%/4.3s 
+```
+
+> [!NOTE]
+> Need to update to halphagui to the latest versions of photutils and statmorph.
+
+
+
 Then stack the output tables.  From cutouts directory:
 ```
 python ~/github/havirgo/python/stack-cutout-halpha-tables.py
