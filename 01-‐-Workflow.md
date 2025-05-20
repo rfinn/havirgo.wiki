@@ -190,7 +190,7 @@ parallel --eta  python ~/github/havirgo/python/get_gr_cont_phot.py :::: virgo-cu
 
 Updated timing information 2025-05-20 : started at 2:08 PM.
 ```
-ETA: 2964s Left: 815 AVG: 4.15s  local:48/53/100%/4.5s
+ETA: 2828s Left: 634 AVG: 4.47s  local:48/234/100%/4.5s
 ```
 
 This takes a while, almost an hour?  Could look into cutting out some measurements that we are not using anymore, like fitting our own radii and magnitudes...
