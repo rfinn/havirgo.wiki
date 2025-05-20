@@ -210,10 +210,26 @@ maybe this is done???
 > Need to update to halphagui to the latest versions of photutils and statmorph.
 -->
 
-
+### Stack Output Tables
 Then stack the output tables.  From cutouts directory:
 ```
 python ~/github/havirgo/python/stack-cutout-halpha-tables.py
+```
+
+Added option to provide a new date:
+```
+python ~/github/havirgo/python/stack-cutout-halpha-tables.py 2025-May-20
+```
+
+On 2025-May-20, getting this output:
+```
+got a new date to use: 2025-May-20
+Found 807 files to stack
+
+getting total number of lines
+nlines = 807
+filling in output table
+writing output table
 ```
 
 And check to see if any are missing by running the following from cutouts directory:
@@ -227,7 +243,6 @@ python ~/github/havirgo/python/check_for_csgr_photwrapper_output.py
 Then moved the output file over to my laptop:
 ```
 scp draco:/data-pool/Halpha/halphagui-output-20240522/cutouts/csgr-output-combined-2024-Sep-29.fits .
-csgr-output-combined-2024-Sep-29.fits
 ```
 
 ### run elliptical photometry on the g and r images as well?
