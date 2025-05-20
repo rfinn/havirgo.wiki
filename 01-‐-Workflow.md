@@ -98,7 +98,7 @@ ETA: 0s Left: 0 AVG: 0.40s  local:0/869/100%/0.4s
 
 * Download the first sheet from [halpha-galaxies-including-duplicates](https://docs.google.com/spreadsheets/d/12eDw8tZsiyt8atk3yj07o5h5HK7RtzxnODJaXkFzPYk/edit?usp=sharing).  
 
-* move and rename file to remove spaces
+* Move and rename file to remove spaces
 
 ```
 cd /home/rfinn/research/Virgo/halpha-tables
@@ -119,25 +119,25 @@ scp conscale_factors.txt draco:/data-pool/Halpha/halphagui-output-20240522/cutou
 
 ## subtract color-based continuum
 
-subtract continuum, using a linear fit of r to halpha based on the g-r color.
-
-`subtract_continuum.py`
+The program `subtract_continuum.py` will subtract the continuum, using a linear fit of r to halpha based on the g-r color.
 
 This can be run in the same way as `reproject_images_2ha.py`.  
 
 
 
-Then from the cutouts directory on draco, type:
+From the cutouts directory on draco, type:
 ```
 cat conscale_factors.txt | parallel --eta --colsep '\t' python ~/github/havirgo/python/subtract_continuum.py {1} {2}
 ```
 > [!NOTE]
-> picking this back up 2025-05-20, and noticed that conscale_factors.txt has only 867 lines, where virgo-cutouts.txt has 868 lines.  I don't know which is missing from conscale_factors.txt and why.  
+> picking this back up 2025-05-20, and noticed that conscale_factors.txt has only 867 lines, where virgo-cutouts.txt has 868 lines.  I don't know which is missing from conscale_factors.txt and why. Wrote `check_conscale_vs_dirnames.py`, and the missing galaxy is VFID2695-WISEAJ133943.29+324346.8-BOK-20220426-VFID2661.  This has a filter correction of 0.49, so I am not going to worry about trying to get this back into the pipeline.
 
+<!--
 outdated:
 ```
 parallel --eta  python ~/github/havirgo/python/subtract_continuum.py :::: conscale_factors.txt 
 ```
+-->
 
 This runs pretty quickly:
 ```
