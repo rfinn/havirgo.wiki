@@ -181,7 +181,6 @@ measure elliptical photometry on the new continuum-subtracted image (CS-gr) imag
 To test on one galaxy:
 ```
 python ~/github/havirgo/python/get_gr_cont_phot.py VFID0569-NGC5989-BOK-20220424-VFID0607
-
 ```
 
 To run on the full sample:
@@ -191,7 +190,7 @@ parallel --eta  python ~/github/havirgo/python/get_gr_cont_phot.py :::: virgo-cu
 
 Updated timing information 2025-05-20 : started at 2:08 PM.
 ```
-ETA: 1930s Left: 842 AVG: 2.35s  local:48/26/100%/3.0s
+ETA: 2964s Left: 815 AVG: 4.15s  local:48/53/100%/4.5s
 ```
 
 This takes a while, almost an hour?  Could look into cutting out some measurements that we are not using anymore, like fitting our own radii and magnitudes...
