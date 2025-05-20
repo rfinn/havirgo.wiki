@@ -146,7 +146,7 @@ ETA: 0s Left: 0 AVG: 0.13s  local:0/867/100%/0.1s
 ```
 
 > [!NOTE]
-> I got some errors (masked arrays different sizes) when running this on 2024-July-08.  It could be that something is slightly out of alignment after redoing cutouts (b/c I didn't redownload the legacy images).  This is an issue with the images that were reprojected to halpha.  So ```rm VFID*/legacy/*ha*.fits``` should do the trick.
+> I got some errors (masked arrays different sizes) when running this on 2024-July-08.  It could be that something is slightly out of alignment after redoing cutouts (b/c I didn't redownload the legacy images).  This is an issue with the images that were reprojected to halpha.  So ```rm VFID*/legacy/*ha*.fits``` should do the trick.  *No errors when running on 2025-05-20, so I must have remade the reprojected images.*
 
 
 <!--
