@@ -245,6 +245,10 @@ Then moved the output file over to my laptop:
 ```
 scp draco:/data-pool/Halpha/halphagui-output-20240522/cutouts/csgr-output-combined-2024-Sep-29.fits .
 ```
+### merge output with output from gui
+
+https://github.com/rfinn/havirgo/blob/main/python/combine_csgr_gui_outputs.py
+
 
 ### run elliptical photometry on the g and r images as well?
 run elliptical photometry on the g and r images as well.  Actually, why do I need to do this?
