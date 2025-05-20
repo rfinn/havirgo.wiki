@@ -28,10 +28,10 @@ These instructions include downloading the Legacy, WISE and GALEX images.
 ```
 python ~/github/havirgo/python/get_missing_legacy_cutouts.py
 ```
-## Get Color-Corrected Continuum-Subtracted Image
+# Get Color-Corrected Continuum-Subtracted Image
 
 
-### reproject legacy g and r image to the halpha image
+## reproject legacy g and r image to the halpha image
 
 The program that does this is:
 ```
@@ -95,7 +95,7 @@ Final value:
 ETA: 0s Left: 0 AVG: 0.40s  local:0/869/100%/0.4s
 ```
 
-### subtract color-based continuum
+## subtract color-based continuum
 
 subtract continuum, using a linear fit of r to halpha based on the g-r color.
 
@@ -113,6 +113,8 @@ Then from the cutouts directory on draco, type:
 ```
 cat conscale_factors.txt | parallel --eta --colsep '\t' python ~/github/havirgo/python/subtract_continuum.py {1} {2}
 ```
+> [!NOTE]
+> picking this back up 2025-05-20, and noticed that conscale_factors.txt has only 867 lines, where virgo-cutouts.txt has 868 lines.  I don't know which is missing from conscale_factors.txt and why.  
 
 outdated:
 ```
