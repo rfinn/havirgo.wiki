@@ -139,16 +139,17 @@ parallel --eta  python ~/github/havirgo/python/subtract_continuum.py :::: consca
 ```
 -->
 
-This runs pretty quickly:
+
+This runs pretty quickly, in about 2 min.  Timing info from 2025-05-20 is
 ```
-ETA: 0s Left: 0 AVG: 0.23s  local:0/868/100%/0.2s
+ETA: 0s Left: 0 AVG: 0.13s  local:0/867/100%/0.1s
 ```
 
 > [!NOTE]
 > I got some errors (masked arrays different sizes) when running this on 2024-July-08.  It could be that something is slightly out of alignment after redoing cutouts (b/c I didn't redownload the legacy images).  This is an issue with the images that were reprojected to halpha.  So ```rm VFID*/legacy/*ha*.fits``` should do the trick.
 
 
-<!---
+<!--
 Then run Gautam's version that determines scale factor automatically.  Again, from the cutouts directory, type:
 ```
 parallel --eta  python ~/github/havirgo/python/subtract_continuum_auto.py :::: virgo-cutouts.txt 
@@ -159,7 +160,7 @@ This takes about twice as long, but it still runs pretty quickly (def time to re
 ```
 ETA: 0s Left: 0 AVG: 0.51s  local:0/868/100%/0.5s
 ```
---->
+-->
 ### measure photometry
 2024-09-29: continuum values are set, so going to run this now.  Also made edits to fix errors in function to run statmorph on the halpha image.
 > [!IMPORTANT] 
