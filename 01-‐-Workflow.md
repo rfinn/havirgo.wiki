@@ -163,6 +163,8 @@ ETA: 0s Left: 0 AVG: 0.51s  local:0/868/100%/0.5s
 -->
 ### measure photometry
 2024-09-29: continuum values are set, so going to run this now.  Also made edits to fix errors in function to run statmorph on the halpha image.
+<!--
+doesn't need to run in halphagui venv
 > [!IMPORTANT] 
 > This must be run in `haphagui` environment `venv`.  
 You can have two different terminals with the different environments, or do the following:
@@ -170,6 +172,7 @@ You can have two different terminals with the different environments, or do the 
 conda deactivate
 source ~/github/halphagui/venv/bin/activate
 ```
+-->
 
 measure elliptical photometry on the new continuum-subtracted image (CS-gr) image using photutils
 
@@ -186,6 +189,11 @@ To run on the full sample:
 parallel --eta  python ~/github/havirgo/python/get_gr_cont_phot.py :::: virgo-cutouts.txt 
 ```
 
+Updated timing information 2025-05-20 : started at 2:08 PM.
+```
+ETA: 1930s Left: 842 AVG: 2.35s  local:48/26/100%/3.0s
+```
+
 This takes a while, almost an hour?  Could look into cutting out some measurements that we are not using anymore, like fitting our own radii and magnitudes...
 
 
@@ -193,9 +201,11 @@ This takes a while, almost an hour?  Could look into cutting out some measuremen
 ETA: 2854s Left: 699 AVG: 4.31s  local:48/169/100%/4.3s 
 ```
 
+<!--
+maybe this is done???
 > [!NOTE]
 > Need to update to halphagui to the latest versions of photutils and statmorph.
-
+-->
 
 
 Then stack the output tables.  From cutouts directory:
