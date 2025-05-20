@@ -193,6 +193,7 @@ Updated timing information 2025-05-20 : started at 2:08 PM.
 ETA: 2828s Left: 634 AVG: 4.47s  local:48/234/100%/4.5s
 ETA: 2232s Left: 437 AVG: 5.21s  local:48/431/100%/5.2s
 ETA: 1562s Left: 294 AVG: 5.32s  local:48/574/100%/5.4s
+ETA: 143s Left: 27 AVG: 5.30s  local:27/841/100%/5.3s
 ```
 
 This takes a while, over an hour?  Could look into cutting out some measurements that we are not using anymore, like fitting our own radii and magnitudes...
