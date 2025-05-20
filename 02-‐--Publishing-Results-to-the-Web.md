@@ -4,7 +4,7 @@
 
 # Individual Galaxies
 
-# Build webpage for cutouts
+## Build webpage for cutouts
 In order for the webpage to have the right images in the **Next** and **Previous** links, all of the cutouts need to be in the same directory.  This is the case for /data-pool/Halpha/halphagui-output-20230711/cutouts/
 
 I rewrote `build_web_cutouts2.py` so that I can run this is parallel.
@@ -65,7 +65,7 @@ Then run the following:
 python ~/github/havirgo/python/runone_cutout_web.py VFID0474-WISEAJ114424.53+605302.6-BOK-20210417-VFID0520
 ```
 
-# Build index page for cutouts
+## Build index page for cutouts
 
 Move to the html director (`/data-pool/Halpha/html_dev/cutouts`):
 ```
@@ -88,7 +88,7 @@ rsync -avz cutouts fitsxfr.siena.edu:/var/www/html/fits/virgo/.
 ```
 
 
-# Older Text
+## Older Text
 
 In cutouts directory
 ```
