@@ -77,7 +77,7 @@ Then run
 python ~/github/havirgo/python/build_cutout_index.py
 ```
 
-# Sync webpages to live website
+## Sync webpages to live website
 When finished, I move the html files from draco to facultyweb.siena.edu.
 ```
 cd ..
