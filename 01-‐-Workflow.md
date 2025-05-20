@@ -95,7 +95,7 @@ Final value:
 ETA: 0s Left: 0 AVG: 0.40s  local:0/869/100%/0.4s
 ```
 ## get continuum scale factors
-> [!NOTE]
+> [!TIP]
 > This does not need to be run unless the conscale factors are changed in the google sheet.  
 
 * Move and rename file to remove spaces
@@ -121,7 +121,7 @@ scp conscale_factors.txt draco:/data-pool/Halpha/halphagui-output-20240522/cutou
 
 The program `subtract_continuum.py` will subtract the continuum, using a linear fit of r to halpha based on the g-r color.
 
-This can be run in the same way as `reproject_images_2ha.py`.  
+This can be run in parallel, the same way as for `reproject_images_2ha.py`.  
 
 
 
@@ -192,15 +192,17 @@ Updated timing information 2025-05-20 : started at 2:08 PM.
 ```
 ETA: 2828s Left: 634 AVG: 4.47s  local:48/234/100%/4.5s
 ETA: 2232s Left: 437 AVG: 5.21s  local:48/431/100%/5.2s
+ETA: 1562s Left: 294 AVG: 5.32s  local:48/574/100%/5.4s
 ```
 
-This takes a while, almost an hour?  Could look into cutting out some measurements that we are not using anymore, like fitting our own radii and magnitudes...
+This takes a while, over an hour?  Could look into cutting out some measurements that we are not using anymore, like fitting our own radii and magnitudes...
 
 
+<!--
 ```
 ETA: 2854s Left: 699 AVG: 4.31s  local:48/169/100%/4.3s 
 ```
-
+-->
 <!--
 maybe this is done???
 > [!NOTE]
@@ -276,7 +278,8 @@ ETA: 0s Left: 0 AVG: 0.71s  local:0/868/100%/0.7s
 ```
 
 >!WARNING
-> The errors are not correct and need to be dealt with asap.  could be b/c scaling to SFR makes poisson errors invalid?
+> The errors in the SFR photometry are not correct and need to be dealt with asap.  I think this is b/c the sfr image is in log scale... 
+ could be b/c scaling to SFR makes poisson errors invalid?
 
 # Build webpage for cutouts
 In order for the webpage to have the right images in the **Next** and **Previous** links, all of the cutouts need to be in the same directory.  This is the case for /data-pool/Halpha/halphagui-output-20230711/cutouts/
@@ -359,5 +362,4 @@ cd ..
 
 ```
 rsync -avz cutouts fitsxfr.siena.edu:/var/www/html/fits/virgo/.
-
 ```
