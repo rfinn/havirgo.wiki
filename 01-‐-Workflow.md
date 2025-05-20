@@ -95,8 +95,8 @@ Final value:
 ETA: 0s Left: 0 AVG: 0.40s  local:0/869/100%/0.4s
 ```
 ## get continuum scale factors
-
-* Download the first sheet from [halpha-galaxies-including-duplicates](https://docs.google.com/spreadsheets/d/12eDw8tZsiyt8atk3yj07o5h5HK7RtzxnODJaXkFzPYk/edit?usp=sharing).  
+> [!NOTE]
+> This does not need to be run unless the conscale factors are changed in the google sheet.  
 
 * Move and rename file to remove spaces
 
