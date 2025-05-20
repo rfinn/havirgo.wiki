@@ -28,10 +28,10 @@ These instructions include downloading the Legacy, WISE and GALEX images.
 ```
 python ~/github/havirgo/python/get_missing_legacy_cutouts.py
 ```
-# Get Color-Corrected Continuum-Subtracted Image
+## Get Color-Corrected Continuum-Subtracted Image
 
 
-## reproject legacy g and r image to the halpha image
+### reproject legacy g and r image to the halpha image
 
 The program that does this is:
 ```
@@ -94,7 +94,7 @@ Final value:
 ```
 ETA: 0s Left: 0 AVG: 0.40s  local:0/869/100%/0.4s
 ```
-## get continuum scale factors
+### get continuum scale factors
 > [!TIP]
 > This does not need to be run unless the conscale factors are changed in the google sheet.  
 
@@ -117,7 +117,7 @@ cd ~/research/Virgo/halpha-tables
 scp conscale_factors.txt draco:/data-pool/Halpha/halphagui-output-20240522/cutouts/.
 ```
 
-## subtract color-based continuum
+### subtract color-based continuum
 
 The program `subtract_continuum.py` will subtract the continuum, using a linear fit of r to halpha based on the g-r color.
 
