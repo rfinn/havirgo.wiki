@@ -230,7 +230,7 @@ csgr-output-combined-2024-Sep-29.fits
 ### run elliptical photometry on the g and r images as well.
 run elliptical photometry on the g and r images as well.  Actually, why do I need to do this?
 
-> [!TODO]
+> [!NOTE]
 > TODO - not sure if we need this, actually.  I can't remember why I wanted to do it.
 
 ## Get Stellar Mass and H-alpha SFR Images and Measure Photometry
