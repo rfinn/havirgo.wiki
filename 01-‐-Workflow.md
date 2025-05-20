@@ -94,6 +94,28 @@ Final value:
 ```
 ETA: 0s Left: 0 AVG: 0.40s  local:0/869/100%/0.4s
 ```
+## get continuum scale factors
+
+* Download the first sheet from [halpha-galaxies-including-duplicates](https://docs.google.com/spreadsheets/d/12eDw8tZsiyt8atk3yj07o5h5HK7RtzxnODJaXkFzPYk/edit?usp=sharing).  
+
+* move and rename file to remove spaces
+
+```
+cd /home/rfinn/research/Virgo/halpha-tables
+mv ~/Downloads/halpha-galaxies-including-duplicates\ -\ hagalaxies-including-duplicates.csv hagalaxies-including-duplicates.csv
+```
+
+* Then run `parse_cs_factor.py` to calculate the CS scale factors:
+
+```
+python ~/github/havirgo/python/parse_cs_factor.py
+```
+
+* Copy file with continuum scale factors to draco:
+```
+cd ~/research/Virgo/halpha-tables
+scp conscale_factors.txt draco:/data-pool/Halpha/halphagui-output-20240522/cutouts/.
+```
 
 ## subtract color-based continuum
 
@@ -103,11 +125,7 @@ subtract continuum, using a linear fit of r to halpha based on the g-r color.
 
 This can be run in the same way as `reproject_images_2ha.py`.  
 
-From linux laptop, copy file with continuum scale factors to draco:
-```
-cd /home/rfinn/research/Virgo/halpha-tables
-scp conscale_factors.txt draco:/data-pool/Halpha/halphagui-output-20240522/cutouts/.
-```
+
 
 Then from the cutouts directory on draco, type:
 ```
