@@ -165,7 +165,11 @@ ETA: 0s Left: 0 AVG: 0.51s  local:0/868/100%/0.5s
 2024-09-29: continuum values are set, so going to run this now.  Also made edits to fix errors in function to run statmorph on the halpha image.
 > [!IMPORTANT] 
 > This must be run in `haphagui` environment `venv`.  
-
+You can have two different terminals with the different environments, or do the following:
+```
+conda deactivate
+source ~/github/halphagui/venv/bin/activate
+```
 
 measure elliptical photometry on the new continuum-subtracted image (CS-gr) image using photutils
 
@@ -242,7 +246,7 @@ ETA: 0s Left: 0 AVG: 0.14s  local:0/868/100%/0.1s
 You can have two different terminals with the different environments, or do the following:
 ```
 conda deactivate
-source ~/github/halphagui/bin/activate
+source ~/github/halphagui/venv/bin/activate
 ```
 
 Then run the code in parallel for the halpha sample:
