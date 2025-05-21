@@ -241,6 +241,10 @@ python ~/github/havirgo/python/check_for_csgr_photwrapper_output.py
 > [!NOTE]
 > 2024-09-29 fixed problem in parsing the directory name for a few.  And then commented out part where it calculates the R30, R50 and R90 for image2.  It was taking forever/never finishing, and I don't know how useful these measurements will be.  We have other estimates for these, including R20 and R80 from statmorph.
 
+
+> [!NOTE]
+> 2025-05-20 The program won't complete for about 10 galaxies.  Gets stuck on statmorph.  These are mostly the big galaxies that have super big cutouts.  Could comment out statmorph and see what happens...
+
 Then moved the output file over to my laptop:
 ```
 scp draco:/data-pool/Halpha/halphagui-output-20240522/cutouts/csgr-output-combined-2024-Sep-29.fits .
