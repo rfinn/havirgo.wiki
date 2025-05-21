@@ -245,6 +245,19 @@ python ~/github/havirgo/python/check_for_csgr_photwrapper_output.py
 > [!NOTE]
 > 2025-05-20 The program won't complete for about 10 galaxies.  Gets stuck on statmorph.  These are mostly the big galaxies that have super big cutouts.  Could comment out statmorph and see what happens...
 
+```
+(virgo) rfinn@draco:/data-pool/Halpha/halphagui-output-20240522/cutouts$ python ~/github/havirgo/python/check_for_csgr_photwrapper_output.py 2025-May-20
+got a new date to use: 2025-May-20
+Missing halpha-csgr file for VFID1167-MESSIER109-INT-20220501-VFID1168
+Missing halpha-csgr file for VFID1212-NGC3953-INT-20220503-VFID1213
+Missing halpha-csgr file for VFID1550-MESSIER051a-BOK-20210315-VFID1573
+Missing halpha-csgr file for VFID2933-NGC4274-INT-20220505-VFID2935
+Missing halpha-csgr file for VFID3095-NGC4559-INT-20220504-VFID3098
+Missing halpha-csgr file for VFID5292-NGC5248-INT-20190207-p107
+Missing halpha-csgr file for VFID5851-NGC5363-INT-20190206-p120
+Missing halpha-csgr file for VFID6033-NGC5566-INT-20190208-p131
+Missing halpha-csgr file for VFID6307-NGC5838-INT-20190604-p028
+```
 Then moved the output file over to my laptop:
 ```
 scp draco:/data-pool/Halpha/halphagui-output-20240522/cutouts/csgr-output-combined-2024-Sep-29.fits .
